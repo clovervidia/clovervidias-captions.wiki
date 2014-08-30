@@ -1,5 +1,5 @@
 #Wiki Home
 
-Oh boy, I get my own wiki!
+Well, hi?
 
-Great.
+Check out the pages on this wiki if you have questions about my captions. Or bother me on Steam.

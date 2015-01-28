@@ -2,11 +2,42 @@
 
 ##Current Release
 
-##v2.2 6/29/14
+###v2.4.2 2015-01-26
+
+Added some <len:#> tags to the Weapon Switcher captions so that they disappear after 1 second. If this is undesired, contact me on Steam.
+
+##Outdated Releases
+
+###v2.4.1 2014-12-22
+
+Added some fancy numbers in circles (like ①②③) to the weapon switcher captions so you know what slot it is at a glance.
+
+###v2.4 2014-12-22
+
+Changed date format for the readme to follow some ISO standard.
+Also added some more taunt lines in case you were getting flooded by "No caption found for x.y.z" in your consoles.
+
+By the way, please read the readme_also.txt before asking me why X and Y actions/events aren't captioned.
+
+###v2.3.1 11/9/14
+
+Added readme_also.txt, which contains many things people request from captions that aren't currently possible. Please read it before asking me to add a feature which I've already tried and determined impossible at the current moment.
+
+###v2.3 10/26/14
+
+Added captions for the Helltower spells. They'll be in the same green that Merasmus and the Skeletons use in the killfeed.
+
+###v2.2 6/29/14
 
 Added all new #Clear.X captions, where X is the number of caption lines you wish you clear. I've included 1-6, and if you need more, you can copy and paste mine to make your own.
 
-##Outdated Releases
+###v2.1 6/19/14
+
+Added blank captions for the new dancing taunts added to get rid of the "No caption found for X" errors in the console.
+
+###v2.2 6/29/14
+
+Added all new #Clear.X captions, where X is the number of caption lines you wish you clear. I've included 1-6, and if you need more, you can copy and paste mine to make your own.
 
 ###v2.1 6/19/14
 

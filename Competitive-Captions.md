@@ -22,7 +22,7 @@ In addition to the normal captions, I've added the usual stuff that you would ex
  * Sniper: Yellow
  * Spy: Grey
 
-Check the [Screenshots] page for a sample of these colors, or `cc_emit #Color.Coder` to test them out once you have the captions installed.
+Check the [Screenshots](https://github.com/clovervidia/clovervidias-captions/wiki/Screenshots) page for a sample of these colors, or `cc_emit #Color.Coder` to test them out once you have the captions installed.
 
 Or if you want to see the colors right here, have a gander:
 

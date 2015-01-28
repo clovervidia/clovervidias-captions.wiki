@@ -12,14 +12,14 @@ So, let's have at it.
 
 In addition to the normal captions, I've added the usual stuff that you would expect. They're also colored according to the class.
 
- * Demoman: Blue
- * Engineer: Orange
- * Heavy: Brown
- * Medic: Blue-green
- * Pyro: Pink
  * Scout: Purple
- * Sniper: Yellow
  * Soldier: Green
+ * Pyro: Pink
+ * Demoman: Blue
+ * Heavy: Brown
+ * Engineer: Orange
+ * Medic: Blue-green
+ * Sniper: Yellow
  * Spy: Grey
 
 Check the [Screenshots] page for a sample of these colors, or `cc_emit #Color.Coder` to test them out once you have the captions installed.

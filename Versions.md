@@ -2,11 +2,16 @@
 
 ##Current Release
 
+###v2.5 2015-01-31
+
+Updated the Medic's "Über activated!" lines to be specific for the Medi Gun and the Kritzkrieg/Quick-Fix.  
+Also, I added an approximate timer for the Übercharge which has a secondary caption for 50% and the Über expiring. It lasts for roughly 7.5 seconds, the average Übercharge time, which can be reduced by charging multiple targets. So, like I said, it's an approximation.
+
+##Outdated Releases
+
 ###v2.4.2 2015-01-26
 
 Added some <len:#> tags to the Weapon Switcher captions so that they disappear after 1 second. If this is undesired, contact me on Steam.
-
-##Outdated Releases
 
 ###v2.4.1 2014-12-22
 
@@ -14,7 +19,7 @@ Added some fancy numbers in circles (like ①②③) to the weapon switcher capt
 
 ###v2.4 2014-12-22
 
-Changed date format for the readme to follow some ISO standard.
+Changed date format for the readme to follow some ISO standard.  
 Also added some more taunt lines in case you were getting flooded by "No caption found for x.y.z" in your consoles.
 
 By the way, please read the readme_also.txt before asking me why X and Y actions/events aren't captioned.

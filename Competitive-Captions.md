@@ -41,5 +41,6 @@ I won't bore you with the exact caption lines, but here are the things that are 
  * Class took heavy damage
  * Class took light damage
  * Class was buffed
+ * Class identified as a disguised Spy
 
 Also, everything besides the script-related captions are **bold** and UPPERCASE so you'll be able to recognize them easily.

@@ -13,7 +13,7 @@ So, let's have at it.
 In addition to the normal captions, I've added the usual stuff that you would expect. They're also colored according to the class.
 
  * Scout: Vexing Violet
- * Soldier: Green
+ * Soldier: Galvanizing Green
  * Pyro: Phantasmal Pink
  * Demoman: Barbarous Blue
  * Heavy: Boundless Brown

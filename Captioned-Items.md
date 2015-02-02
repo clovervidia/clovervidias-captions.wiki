@@ -5,12 +5,12 @@ Here's a list of the things that are captioned:
 Keep in mind some things will be class-colored:
 
  * Scout: Vexing Violet
- * Soldier: Galvanizing Green
+ * Soldier: Agonizing Emerald
  * Pyro: Phantasmal Pink
  * Demoman: Barbarous Blue
  * Heavy: Boundless Brown
  * Engineer: Optimistic Orange
- * Medic: Agonizing Emerald
+ * Medic: Galvanizing Green
  * Sniper: Yonder Yellow
  * Spy: Sneaky Silver
 

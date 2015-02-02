@@ -67,6 +67,8 @@ If, for whatever reason, you have closecaption_clovervidiar and want to try out 
 
 and they will be activated. Set `cc_subtitles` to `1` to deactivate them.
 
+Read more about competitive captions on the [Captioned Items](https://github.com/clovervidia/clovervidias-captions/wiki/Captioned-Items#competitive-captions) page.
+
 #And that's all there is to it
 
 If you wish to edit these captions, use the editor linked in the sidebar to compile the .txt into a usable .dat file.

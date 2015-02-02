@@ -2,12 +2,16 @@
 
 ##Current Release
 
+###v2.5.1 2015-02-01
+
+Added some new Spy-calling lines for calling out disguised spies, which can, thankfully, be activated and deactivated the same way as the other spammy captions - with cc_subtitles 1.
+
+##Outdated Releases
+
 ###v2.5 2015-01-31
 
 Updated the Medic's "Über activated!" lines to be specific for the Medi Gun and the Kritzkrieg/Quick-Fix.  
 Also, I added an approximate timer for the Übercharge which has a secondary caption for 50% and the Über expiring. It lasts for roughly 7.5 seconds, the average Übercharge time, which can be reduced by charging multiple targets. So, like I said, it's an approximation.
-
-##Outdated Releases
 
 ###v2.4.2 2015-01-26
 

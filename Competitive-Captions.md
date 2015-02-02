@@ -13,12 +13,12 @@ So, let's have at it.
 In addition to the normal captions, I've added the usual stuff that you would expect. They're also colored according to the class.
 
  * Scout: Vexing Violet
- * Soldier: Galvanizing Green
+ * Soldier: Agonizing Emerald
  * Pyro: Phantasmal Pink
  * Demoman: Barbarous Blue
  * Heavy: Boundless Brown
  * Engineer: Optimistic Orange
- * Medic: Agonizing Emerald
+ * Medic: Galvanizing Green
  * Sniper: Yonder Yellow
  * Spy: Sneaky Silver
 

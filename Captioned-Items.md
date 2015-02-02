@@ -5,7 +5,7 @@ Here's a list of the things that are captioned:
 Keep in mind some things will be class-colored:
 
  * Scout: Vexing Violet
- * Soldier: Green
+ * Soldier: Galvanizing Green
  * Pyro: Phantasmal Pink
  * Demoman: Barbarous Blue
  * Heavy: Boundless Brown

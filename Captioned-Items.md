@@ -20,6 +20,8 @@ Also, if you feel that you're missing out on the Competitive Caption action, don
 
 ##General Captions
 
+The captions that aren't very spammy and will always be enabled:
+
  * Class teleported nearby (in their color)
  
  * Class on fire (in red)
@@ -35,6 +37,15 @@ Also, if you feel that you're missing out on the Competitive Caption action, don
 
  * Scout drinking BONK! (in Scout's purple)
  * Scout dodging with BONK! (in Scout's purple)
+
+##Competitive Captions
+
+Some captions are just too damn spammy, so I made them optional for competitive use:
+
+ * Class took heavy damage
+ * Class took light damage
+ * Class was buffed
+ * Class identified as a disguised Spy
 
 ##MvM Captions
 

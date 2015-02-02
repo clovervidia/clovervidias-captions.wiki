@@ -4,15 +4,15 @@ Here's a list of the things that are captioned:
 
 Keep in mind some things will be class-colored:
 
- * Demoman: Blue
- * Engineer: Orange
- * Heavy: Brown
- * Medic: Blue-green
- * Pyro: Pink
- * Scout: Purple
- * Sniper: Yellow
+ * Scout: Vexing Violet
  * Soldier: Green
- * Spy: Grey
+ * Pyro: Phantasmal Pink
+ * Demoman: Barbarous Blue
+ * Heavy: Boundless Brown
+ * Engineer: Optimistic Orange
+ * Medic: Agonizing Emerald
+ * Sniper: Yonder Yellow
+ * Spy: Sneaky Silver
 
 Check the [Screenshots](https://github.com/clovervidia/clovervidias-captions/wiki/Screenshots) page for a sample of these colors, or `cc_emit #Color.Coder` to test them out once you have the captions installed.
 

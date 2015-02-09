@@ -4,11 +4,17 @@ Using the .zip is simple enough. Extract the .zip, then move the folder into `cu
 
 Next thing you need to do is add the following line to your `autoexec.cfg`.
 
-`cc_lang clovervidiar`
+    closecaption 1
+    cc_subtitles 1
+    cc_lang clovervidiar
+    cc_predisplay_time 0
 
 If you want to use the competitive captions instead, add this to your `autoexec.cfg` *instead* of the previous one.
 
-`cc_lang clovervidiac`
+    closecaption 1
+    cc_subtitles 0
+    cc_lang clovervidiac
+    cc_predisplay_time 0
 
 #Some (Optional) Setup Required
 

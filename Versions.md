@@ -2,11 +2,15 @@
 
 ##Current Release
 
+###v2.5.2 2015-02-10
+
+Added new colors for the Übercharge activated vs the Kritz/Quick-Fix activated captions. Lemme know if you don't like them.
+
+##Outdated Releases
+
 ###v2.5.1 2015-02-01
 
 Added some new Spy-calling lines for calling out disguised spies, which can, thankfully, be activated and deactivated the same way as the other spammy captions - with cc_subtitles 1.
-
-##Outdated Releases
 
 ###v2.5 2015-01-31
 

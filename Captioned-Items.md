@@ -14,7 +14,8 @@ Keep in mind some things will be class-colored:
  * Sniper: Yonder Yellow
  * Spy: Sneaky Silver
 
-Check the [Screenshots](https://github.com/clovervidia/clovervidias-captions/wiki/Screenshots) page for a sample of these colors, or `cc_emit #Color.Coder` to test them out once you have the captions installed.
+Check the [Screenshots](https://github.com/clovervidia/clovervidias-captions/wiki/Screenshots) page for a sample of these colors, or `cc_emit #Color.Key` to test them out once you have the captions installed.
+
 
 Also, if you feel that you're missing out on the Competitive Caption action, don't worry! A quick `cc_subtitles 0` will activate all those captions in case you want to give them a go. The only real difference is that they are always enabled in Competitive Captions so there's less to worry about for those players.
 

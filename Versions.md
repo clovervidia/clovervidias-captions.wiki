@@ -2,11 +2,15 @@
 
 ##Current Release
 
+###v2.5.4 2015-05-25
+
+Fixed "Spy on fire" captions not showing up, thanks iSk_
+
+##Outdated Releases
+
 ###v2.5.3 2015-03-15
 
 Added clovervidiaw, a copy of clovervidiac without the class-specific colors, except for Medic, Jarate, and Engineer's buildings. Give it a try!
-
-##Outdated Releases
 
 ###v2.5.2 2015-02-10
 

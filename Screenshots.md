@@ -1,4 +1,4 @@
-#Screenshots
+# Screenshots
 
 The basic "All binds properly loaded." and "\<class> config loaded." The Loadout Switcher and Sentry-jumping captions are not in there by default, but you can find them under the "Script Specific" section of captions at the bottom.
 ![](https://dl.dropboxusercontent.com/u/7475571/tf2/clovervidia%27s%20captions%20pictures/All%20binds%20properly%20loaded.png)

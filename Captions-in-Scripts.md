@@ -1,4 +1,4 @@
-#Using Captions in your Scripts
+# Using Captions in your Scripts
 
 Ever wanted to show text on screen when you toggle something on and off? Well, enter close captions!
 
@@ -26,7 +26,7 @@ Basically, whenever I hit `R`, it toggles rocket-jumping on and off. Additionall
 
 This emits the caption tagged `#RJ.Enabled` to the screen.
 
-#Looking for a good caption
+# Looking for a good caption
 
 I have made several common captions for scripts that people commonly use so that you don't have to make your own.
 
@@ -59,11 +59,11 @@ The letter between Autofire and ON/OFF represents which color it is: Red, Green 
     "[+=●●] Turbo B <B>ON"
 
 
-##Weapon Switcher Captions
+## Weapon Switcher Captions
 
 If you play using a weapon switcher and without viewmodels enabled, it can be hard to keep track of which weapon is currently out. I've added captions for each class, as well as a general set for you to use in your switcher script.
 
-###Class captions
+### Class captions
 
 The basic name is #CLASS.1,2,3,4,5. Only Engineer has 4 and 5 captions for his two PDAs.
 
@@ -71,7 +71,7 @@ The basic name is #CLASS.1,2,3,4,5. Only Engineer has 4 and 5 captions for his t
 
 `"Switched to <B>Minigun"`
 
-###General captions
+### General captions
 
 Just three for the three basic slots. #Weapon.1, #Weapon.2 and #Weapon.3.
 
